@@ -1,0 +1,136 @@
+{
+  "best_model": "GradientBoosting",
+  "residual_interval_halfwidth_90": 16.33,
+  "validation_metrics_2023": {
+    "Persistence_Baseline": {
+      "mae": 14.084,
+      "rmse": 20.695,
+      "r2": 0.2231,
+      "mape_pct": 25.14,
+      "skill_vs_persistence": 0.0
+    },
+    "Ridge": {
+      "mae": 8.614,
+      "rmse": 12.613,
+      "r2": 0.7114,
+      "mape_pct": 13.78,
+      "skill_vs_persistence": 0.3905
+    },
+    "RandomForest": {
+      "mae": 7.764,
+      "rmse": 12.172,
+      "r2": 0.7313,
+      "mape_pct": 12.45,
+      "skill_vs_persistence": 0.4119
+    },
+    "GradientBoosting": {
+      "mae": 7.55,
+      "rmse": 11.783,
+      "r2": 0.7482,
+      "mape_pct": 12.08,
+      "skill_vs_persistence": 0.4307
+    },
+    "HistGradientBoosting": {
+      "mae": 7.629,
+      "rmse": 11.949,
+      "r2": 0.741,
+      "mape_pct": 12.19,
+      "skill_vs_persistence": 0.4226
+    }
+  },
+  "test_metrics_2024": {
+    "Persistence_Baseline": {
+      "mae": 14.166,
+      "rmse": 21.252,
+      "r2": 0.0971,
+      "mape_pct": 25.14,
+      "skill_vs_persistence": 0.0
+    },
+    "Ridge": {
+      "mae": 8.423,
+      "rmse": 12.244,
+      "r2": 0.7003,
+      "mape_pct": 13.96,
+      "skill_vs_persistence": 0.4239
+    },
+    "RandomForest": {
+      "mae": 7.493,
+      "rmse": 11.465,
+      "r2": 0.7372,
+      "mape_pct": 12.37,
+      "skill_vs_persistence": 0.4605
+    },
+    "GradientBoosting": {
+      "mae": 7.353,
+      "rmse": 11.226,
+      "r2": 0.748,
+      "mape_pct": 12.17,
+      "skill_vs_persistence": 0.4717
+    },
+    "HistGradientBoosting": {
+      "mae": 7.273,
+      "rmse": 11.159,
+      "r2": 0.7511,
+      "mape_pct": 11.96,
+      "skill_vs_persistence": 0.4749
+    }
+  },
+  "per_region_test_metrics_2024": {
+    "Chicago Metro": {
+      "mae": 5.166,
+      "rmse": 6.951,
+      "r2": 0.7915,
+      "mape_pct": 11.08,
+      "skill_vs_persistence": 0.5923
+    },
+    "Denver Front Range": {
+      "mae": 8.127,
+      "rmse": 12.408,
+      "r2": 0.6639,
+      "mape_pct": 13.88,
+      "skill_vs_persistence": 0.4446
+    },
+    "Houston Ship Channel": {
+      "mae": 5.591,
+      "rmse": 8.216,
+      "r2": 0.7411,
+      "mape_pct": 10.2,
+      "skill_vs_persistence": 0.549
+    },
+    "Los Angeles Basin": {
+      "mae": 8.164,
+      "rmse": 13.797,
+      "r2": 0.6421,
+      "mape_pct": 11.44,
+      "skill_vs_persistence": 0.4137
+    },
+    "Phoenix Valley": {
+      "mae": 8.899,
+      "rmse": 12.58,
+      "r2": 0.7752,
+      "mape_pct": 12.22,
+      "skill_vs_persistence": 0.4379
+    },
+    "Salt Lake Valley": {
+      "mae": 8.174,
+      "rmse": 11.739,
+      "r2": 0.7388,
+      "mape_pct": 14.21,
+      "skill_vs_persistence": 0.4918
+    }
+  },
+  "top_12_features": {
+    "aqi_lag1": 0.25844,
+    "wet_washout_factor": 0.09475,
+    "wind_inv": 0.08486,
+    "precip_mm": 0.07901,
+    "ventilation_index_m2s": 0.07671,
+    "log_ventilation_index": 0.06243,
+    "wind_speed_ms": 0.05381,
+    "aqi_roll7_mean": 0.04943,
+    "temp_c": 0.04132,
+    "aqi_roll14_mean": 0.03753,
+    "doy_cos2": 0.01707,
+    "o3_lag1": 0.01688
+  }
+}
